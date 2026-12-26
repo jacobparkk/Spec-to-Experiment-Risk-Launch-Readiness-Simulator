@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.openai.com; form-action 'none'; base-uri 'none'">
+<title>Launch Readiness Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap row">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#235be7"/><path d="M7 25 17 7h5L12 25zm8 0 7-13 7 13h-5l-2-5-2.5 5z" fill="white"/></svg>Launch Readiness Simulator</div>
+<div class="tools"><span id="mode"></span><button id="key" aria-label="BYOK settings"></button></div>
+</div></header>
+<main class="wrap">
+<div class="row title"><div class="picker"><button id="scenario" aria-expanded="false"></button><div id="menu" hidden></div></div>
+<div class="tools"><button class="outline wide" id="custom">+ Custom spec</button><button id="reset" title="Reset scenario" aria-label="Reset scenario"></button><button class="primary" id="export"></button></div></div>
+<section id="hero"></section>
+<nav></nav>
+<div id="panel"></div>
+</main>
+<dialog><div class="row"><h2 id="heading"></h2><button id="close" aria-label="Close">✕</button></div><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="presets/data.js"></script><script src="model.js"></script><script src="app.js"></script>
+</body></html>
